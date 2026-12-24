@@ -1,9 +1,21 @@
-# Arcanum - eBook Reader
+<p align="center">
+  <img src="assets/banner.png" alt="Arcanum Banner" width="100%" />
+</p>
 
-**One Android reader for every ebook, document and comic you own.**
-EPUB, MOBI/AZW3, PDF, DOCX, CBZ/CBR and 20 file formats in total—with a custom pagination engine, 26 handcrafted themes, 10 bundled fonts, and built-in OPDS catalogs.
+<p align="center">
+  <img src="assets/logo.png" alt="Arcanum Logo" width="96" />
+</p>
 
-`Android` · `Offline-first` · `Built with React Native` · `No Ads`
+<h1 align="center">Arcanum - eBook Reader</h1>
+
+<p align="center">
+  <strong>One Android reader for every ebook, document and comic you own.</strong><br />
+  EPUB, MOBI/AZW3, PDF, DOCX, CBZ/CBR and 20 file formats in total—with a custom pagination engine, 26 handcrafted themes, 10 bundled fonts, and built-in OPDS catalogs.
+</p>
+
+<p align="center">
+  <code>Android</code> · <code>Offline-first</code> · <code>Built with React Native</code> · <code>No Ads</code>
+</p>
 
 <p>
   <img src="screenshots/1.jpeg" width="23%" />
