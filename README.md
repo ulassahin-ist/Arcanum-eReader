@@ -2,7 +2,7 @@
   <table width="100%">
     <tr>
       <td align="center">
-        <img src="assets/banner.jpeg" alt="Arcanum Banner" width="100%" />
+        <img src="screenshots/banner.jpeg" alt="Arcanum Banner" width="100%" />
       </td>
     </tr>
   </table>
@@ -12,7 +12,7 @@
   <table width="140">
     <tr>
       <td align="center">
-        <img src="assets/logo.jpeg" alt="Arcanum Logo" width="96" />
+        <img src="screenshots/logo.jpeg" alt="Arcanum Logo" width="96" />
       </td>
     </tr>
   </table>
