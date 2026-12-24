@@ -1,34 +1,56 @@
-<p align="center">
-  <img src="screenshots/banner.jpeg" alt="Arcanum Banner" width="100%" />
-</p>
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td align="center">
+        <img src="assets/banner.png" alt="Arcanum Banner" width="100%" />
+      </td>
+    </tr>
+  </table>
+</div>
 
-<p align="center">
-  <img src="screenshots/logo.png" alt="Arcanum Logo" width="96" />
-</p>
+<div align="center">
+  <table width="140">
+    <tr>
+      <td align="center">
+        <img src="assets/logo.png" alt="Arcanum Logo" width="96" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 <h1 align="center">Arcanum - eBook Reader</h1>
 
-<p align="center">
-  <strong>One Android reader for every ebook, document and comic you own.</strong><br />
-  EPUB, MOBI/AZW3, PDF, DOCX, CBZ/CBR and 20 file formats in total—with a custom pagination engine, 26 handcrafted themes, 10 bundled fonts, and built-in OPDS catalogs.
-</p>
+<div align="center">
+  <table width="85%">
+    <tr>
+      <td align="left">
+        <strong>One Android reader for every ebook, document and comic you own.</strong><br />
+        EPUB, MOBI/AZW3, PDF, DOCX, CBZ/CBR and 20 file formats in total—with a custom pagination engine, 26 handcrafted themes, 10 bundled fonts, and built-in OPDS catalogs.
+      </td>
+    </tr>
+  </table>
+</div>
 
 <p align="center">
   <code>Android</code> · <code>Offline-first</code> · <code>Built with React Native</code> · <code>No Ads</code>
 </p>
 
-<p>
-  <img src="screenshots/1.jpeg" width="23%" />
-  <img src="screenshots/2.jpeg" width="23%" />
-  <img src="screenshots/3.jpeg" width="23%" />
-  <img src="screenshots/4.jpeg" width="23%" />
-</p>
-<p>
-  <img src="screenshots/5.jpeg" width="23%" />
-  <img src="screenshots/6.jpeg" width="23%" />
-  <img src="screenshots/7.jpeg" width="23%" />
-  <img src="screenshots/8.jpeg" width="23%" />
-</p>
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td align="center" width="25%"><img src="screenshots/1.jpeg" width="100%" /></td>
+      <td align="center" width="25%"><img src="screenshots/2.jpeg" width="100%" /></td>
+      <td align="center" width="25%"><img src="screenshots/3.jpeg" width="100%" /></td>
+      <td align="center" width="25%"><img src="screenshots/4.jpeg" width="100%" /></td>
+    </tr>
+    <tr>
+      <td align="center" width="25%"><img src="screenshots/5.jpeg" width="100%" /></td>
+      <td align="center" width="25%"><img src="screenshots/6.jpeg" width="100%" /></td>
+      <td align="center" width="25%"><img src="screenshots/7.jpeg" width="100%" /></td>
+      <td align="center" width="25%"><img src="screenshots/8.jpeg" width="100%" /></td>
+    </tr>
+  </table>
+</div>
 
 ## Why Arcanum
 
