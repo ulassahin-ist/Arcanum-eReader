@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Arcanum Banner" width="100%" />
+  <img src="screenshots/banner.png" alt="Arcanum Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/logo.png" alt="Arcanum Logo" width="96" />
+  <img src="screenshots/logo.png" alt="Arcanum Logo" width="96" />
 </p>
 
 <h1 align="center">Arcanum - eBook Reader</h1>
