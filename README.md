@@ -12,7 +12,7 @@
   <table width="140">
     <tr>
       <td align="center">
-        <img src="screenshots/logo.jpeg" alt="Arcanum Logo" width="96" />
+        <img src="screenshots/logo.png" alt="Arcanum Logo" width="96" />
       </td>
     </tr>
   </table>
