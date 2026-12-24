@@ -15,6 +15,8 @@ EPUB, MOBI/AZW3, PDF, CBZ/CBR and 15 file types in total, with a custom paginati
   <img src="screenshots/5.jpeg" width="23%" />
   <img src="screenshots/6.jpeg" width="23%" />
   <img src="screenshots/7.jpeg" width="23%" />
+  <img src="screenshots/8.jpeg" width="23%" />
+  
 </p>
 
 ## Why Arcanum
